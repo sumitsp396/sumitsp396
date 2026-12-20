@@ -21,4 +21,4 @@ I integrated **LiDAR, SLAM Toolbox and Nav2** so a mobile robot could map its su
 | Project | What I worked on |
 | --- | --- |
 | Cooperative adaptive cruise control | Simulated model predictive control in MATLAB and Simulink. Studied how vehicles use shared data to coordinate speed and maintain spacing. |
-| Smart telescopic lemon plucker | Combined a Raspberry Pi 5, a camera and sensors with a lightweight telescopic mechanism to help locate and pick lemons. |
+| [Smart Telescopic Lemon Plucker](https://github.com/sumitsp396/smart-telescopic-lemon-plucker) | Led a five-person team, assigned tasks and designed mechanical components in SOLIDWORKS for a telescopic fruit picker. |
