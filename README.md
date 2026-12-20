@@ -6,11 +6,9 @@ I build mobile robots and the software people use to control them. I study Autom
 
 ## Robotics projects I've led
 
-### Coordinating three mobile robots
+### [Coordinating a fleet of mobile robots](https://github.com/sumitsp396/ros2-amr-fleet)
 
-My team built and tested a fleet of three autonomous mobile robots using **ROS 2**. We worked on how to divide tasks among the robots and coordinate their navigation. We tested both manual and autonomous operation.
-
-I'm now working on a web interface that brings live telemetry, task assignment and fleet control into one view.
+I led a team that built a **ROS 2 and Gazebo** warehouse simulation with a dashboard for dispatching tasks and monitoring traffic. We tested manual and autonomous control with three robots, then compared three allocation methods with four robots. The fleet completed all 45 tasks across nine evaluation runs.
 
 ### [Driving a robot from a browser](https://github.com/sumitsp396/ros2-amr-web-dashboard)
 
