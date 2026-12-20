@@ -12,7 +12,7 @@ My team built and tested a fleet of three autonomous mobile robots using **ROS 2
 
 I'm now working on a web interface that brings live telemetry, task assignment and fleet control into one view.
 
-### Driving a robot from a browser
+### [Driving a robot from a browser](https://github.com/sumitsp396/ros2-amr-web-dashboard)
 
 I integrated **LiDAR, SLAM Toolbox and Nav2** so a mobile robot could map its surroundings and navigate autonomously. I also built a dashboard that lets an operator watch the map update and drive the robot remotely. The browser communicates with ROS 2 through **rosbridge** over **WebSocket**.
 
